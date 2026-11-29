@@ -7,7 +7,7 @@ tags:
   - 观鸟
   - 摄影
   - 鸽子窝
-description: 2026 年 10 月 1–7 日观鸟小结：鸽子窝的红嘴鸥、喜鹊、白鹡鸰、杓鹬、燕隼类、鸬鹚与鸥群，附十组 NEF 原片对照。
+description: 2026 年 10 月 1–7 日观鸟小结：鸽子窝的红嘴鸥、喜鹊、白鹡鸰、杓鹬、燕隼类、鸬鹚与鸥群。
 ---
 
 <p>{% post_link birdwatching-october-2026 "阅读版与原片对照" %}</p>
@@ -30,7 +30,7 @@ description: 2026 年 10 月 1–7 日观鸟小结：鸽子窝的红嘴鸥、喜
 
 <p style="text-align: center; color: #757575; font-size: 0.9em; line-height: 1.6;" title="近似全画幅视角；NIKON Z 9 机内 FX；本机 FX 对角线倍率 1.814×，保留 FX 面积 30.37%；排除 2× 像素放大。实际焦距 600 mm。">600 mm (cropped to 1089 mm) · f/6.3 · 1/1600 s · ISO 560</p>
 
-*喜鹊，日出后。2026 年 10 月 1 日，鸽子窝。*
+*喜鹊，日出。2026 年 10 月 1 日，鸽子窝。*
 
 ![白鹡鸰，捕食飞虫。](/downloads/birdwatching-october-2026/previews/B02_EMB_6483.jpg)
 
@@ -68,7 +68,7 @@ description: 2026 年 10 月 1–7 日观鸟小结：鸽子窝的红嘴鸥、喜
 
 *红嘴鸥，急停，翼羽前伸。2026 年 10 月 4 日，鸽子窝。*
 
-![许多鸥在滩涂上方飞行。](/downloads/birdwatching-october-2026/previews/B05_KVA_1204.jpg)
+![滩涂上方。](/downloads/birdwatching-october-2026/previews/B05_KVA_1204.jpg)
 
 <p style="text-align: center; color: #757575; font-size: 0.9em; line-height: 1.6;" title="近似全画幅视角；旋转裁切 -0.73°，对角线倍率 1.127×，保留 FX 面积 61.47%；已排除 2× 像素放大。实际焦距 400 mm。">400 mm (cropped to 451 mm) · f/4.5 · 1/4000 s · ISO 640</p>
 

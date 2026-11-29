@@ -10,7 +10,7 @@ tags:
 description: 2026 年 6 月玄武湖观鸟记录：白头鹎、夜鹭、斑头鸺鹠、麻雀与小鸊鷉。
 ---
 
-![一只白头鹎在荷叶上展开双翼，喙张开。](exports/B01_EMR_4132.jpg)
+![一只白头鹎在荷叶上展开双翼。](exports/B01_EMR_4132.jpg)
 
 <p align="center" style="text-align: center; color: #757575; font-size: 0.9em;">500 mm (cropped to 861 mm) · f/6.7 · 1/3200 s · ISO 2800</p>
 
@@ -24,7 +24,7 @@ description: 2026 年 6 月玄武湖观鸟记录：白头鹎、夜鹭、斑头�
 
 *夜鹭，浅水。2026 年 6 月 15 日，玄武湖。*
 
-![一只斑头鸺鹠背对镜头停在粗枝上，头转向镜头。](exports/B03_DSC_1929.jpg)
+![一只斑头鸺鹠背对镜头停在粗枝上，并且转向镜头。](exports/B03_DSC_1929.jpg)
 
 <p align="center" style="text-align: center; color: #757575; font-size: 0.9em;">500 mm (cropped to 812 mm) · f/6.7 · 1/1000 s · ISO 16000</p>
 

@@ -16,9 +16,7 @@ Z9 录制 N-RAW 时，需要先选择 SDR 或 N-Log。尼康官方说明，这�
 
 但既然记录的是 RAW，为什么拍摄前选择 SDR 或 N-Log，还会留下无法通过后期消除的区别？
 
-我用两轮实拍检查了这个问题。第一轮让两种模式使用完全相同的 ISO、光圈和快门；第二轮扩大 ISO 和光圈范围，寻找两种模式之间更合理的对应关系。随后再单独检查 LUT，区分哪些高光在素材中已经丢失，哪些只是被显示转换剪掉了。
-
-结论：**在本次拍摄与解码流程中，同为 ISO 800，N-Log 的可用高光上限比 SDR 高约 3 EV，但深暗部噪声也更明显。把两份素材都解码成 RWG／Log3G10，并不会消除这些差异。**
+结论：**在本次拍摄与解码流程中，同为 ISO 800，N-Log 的可用高光上限比 SDR 高约 3 EV，但深暗部噪声也更明显。**
 
 第二轮则给出了另一个关键线索：N-Log 800 与 SDR 100、N-Log 4000 与 SDR 500，在统一亮度后，噪声和高光响应十分接近。
 
@@ -33,12 +31,10 @@ Z9 录制 N-RAW 时，需要先选择 SDR 或 N-Log。尼康官方说明，这�
 - N-RAW，NORM 画质。
 - 8.3K，8256 × 4644，50p。
 - 快门 1/100 秒。
-- 第一轮：SDR 800 与 N-Log 800，均为 f/8，灯的亮度为 50%，完全过曝。
+- 第一轮：SDR 800 与 N-Log 800，均为 f/8，灯的亮度完全过曝。
 - 第二轮：SDR 64、100、500、800、4000，以及 N-Log 800、4000；每组覆盖 f/5.6、f/5、f/4.5、f/4、f/3.5、f/3.2、f/2.8，共 49 个曝光参数，灯的亮度为 2%，保证灯芯在 ISO 100，f/4 的情况下略微出现斑马纹而不过曝。
 
-后期比较时，在 Premiere Pro 的 RAW 源设置中统一使用 **REDWideGamutRGB／Log3G10**，关闭序列色彩管理，保持相同的 RAW 源参数，再导出 ProRes 4444 XQ。测量时正确解开视频电平和 Log3G10，回到共同的线性光坐标。
-
-这里没有直接拿两张播放器截图比较亮暗。噪声测量使用连续 50 帧的原生像素，比较同一位置随时间的变化，并在需要时先匹配平均亮度。墙面纹理、门板纹理和图像缩放，不应被当作传感器噪声。
+后期比较时，在 Premiere Pro 的 RAW 源设置中统一使用 **REDWideGamutRGB／Log3G10**，关闭序列色彩管理，保持相同的 RAW 源参数，再导出 ProRes 4444 XQ。测量时正确解开视频电平和 Log3G10。
 
 ![测试场景与测量区域](/downloads/z9-nraw-sdr-nlog/images/measurement_ROI_map.png)
 
@@ -63,7 +59,7 @@ Z9 录制 N-RAW 时，需要先选择 SDR 或 N-Log。尼康官方说明，这�
 
 </div>
 
-两个平台相差约 7.995 倍，也就是约 3 EV。两份素材的普通未饱和区域原本就基本等亮；区别主要出现在 SDR 已经到达上限，而 N-Log 仍能继续记录更亮层次的位置。
+两个平台相差约 7.995 倍，约 3 EV。两份素材的普通未饱和区域原本就基本等亮；区别主要出现在 SDR 已经到达上限，而 N-Log 仍能继续记录更亮层次的位置。
 
 ![高光实拍与线性剖面](/downloads/z9-nraw-sdr-nlog/images/highlight_plateau_comparison.png)
 
@@ -71,7 +67,6 @@ Z9 录制 N-RAW 时，需要先选择 SDR 或 N-Log。尼康官方说明，这�
 
 **同 ISO 800、同光照环境、同曝光三要素下，N-Log 经当前流程解码后的可用高光上限，比 SDR 高约三档。**
 
-注意：这不意味着：“总动态范围多三档”。
 
 ### 暗部：N-Log 暗部噪声较多
 
@@ -90,7 +85,7 @@ Z9 录制 N-RAW 时，需要先选择 SDR 或 N-Log。尼康官方说明，这�
 
 ![同亮度 N-Log／SDR 时间噪声比热力图](/downloads/z9-nraw-sdr-nlog/images/noise_ratio_heatmap.png)
 
-*热力图显示 N-Log／SDR 的时间噪声标准差比：1 表示相当，大于 1 表示 N-Log 噪声更大。沿用本轮亮度匹配，SDR 的线性值与噪声标准差统一乘以 1.0068。每个色块覆盖 64×64 原生像素，在横纵方向每隔 4 像素取一个原生样本，用连续 50 帧计算噪声，再汇总到色块；没有先缩图再测噪声。灰色为剔除的饱和、动态或不宜比较区域。A—E 的标注数值来自上表的完整测量区域。*
+*热力图显示 N-Log／SDR 的时间噪声标准差比：1 表示相当，大于 1 表示 N-Log 噪声更大。*
 
 ![同亮度暗部原生像素对照](/downloads/z9-nraw-sdr-nlog/images/shadow_native_pixel_comparison.png)
 
@@ -171,8 +166,6 @@ SDR 100 与 N-Log 800 很接近，SDR 500 与 N-Log 4000 也很接近。
 *纸上的“4K、120p”等字样只是测试纹理，不是本次拍摄参数。*
 
 ## 四、这是否意味着 N-Log 800 就是 SDR 100 提亮三档？
-
-可以作为描述现象的近似模型，但是不能直接下结论。
 
 本次数据支持：
 
@@ -292,44 +285,13 @@ V02 的问题更明确：**中性输入从 0.71875 到 1.0，三通道输出都�
 
 ### 暗部改善，来自把高光余量用来增加进光
 
-这让寻找向右曝光档位的问题变得更具体：除了试 N-Log 的 Low，是否也应该认真考虑 SDR64，让高光余量转化为更多的实际曝光？
+除了试 N-Log 的 Low，是否也应该认真考虑 SDR64，让高光余量转化为更多的实际曝光？
 
-这个方向也与 Photons to Photos 的 Z9 照片动态范围曲线相容：ISO64 附近的 PDR 约为 11.27 EV，ISO100 约为 10.61 EV，低 ISO 端可以容纳更宽的明暗跨度。但它是照片 RAW 的测量，使用特定暗部信噪比门槛和观看尺度归一化，不能直接拿来给本次 N-RAW 标注动态范围；图中的照片 ISO800 也不能直接对应这里的 N-Log800。[Z9 PDR 曲线](https://www.photonstophotos.net/Charts/PDR.htm#Nikon%20Z%209) · [PDR 定义](https://www.photonstophotos.net/GeneralTopics/Sensors_%26_Raw/Sensor_Analysis_Primer/Engineering_and_Photographic_Dynamic_Range.htm)
+这个方向也与 Photons to Photos 的 Z9 照片动态范围曲线相容：ISO64 附近的 PDR 约为 11.27 EV，ISO100 约为 10.61 EV，低 ISO 端可以容纳更宽的明暗跨度。[Z9 PDR 曲线](https://www.photonstophotos.net/Charts/PDR.htm#Nikon%20Z%209) · [PDR 定义](https://www.photonstophotos.net/GeneralTopics/Sensors_%26_Raw/Sensor_Analysis_Primer/Engineering_and_Photographic_Dynamic_Range.htm)
 
 ### 光线充足时，把 SDR64 作为认真尝试的起点
 
-对于外部环境光充足、能够控制进光的场景，我现在会大胆尝试 **SDR64**：在快门满足运动表现、光圈满足景深要求的前提下，用减光更少的 ND，或在允许时开大光圈，逐步增加实际曝光；以需要保留的高光仍有层次为边界，再把素材统一到需要的输出亮度。具体 ND 档位和曝光量由场景决定。
+对于外部环境光充足、能够控制进光的场景，我现在会大胆尝试 **SDR64**。
 
 **N-Log 的 Low 档并不应被预设为优于 SDR64 的向右曝光选择。** 本次直接测过的 Lo0.7 没有表现出 SDR64 的较晚触顶优势；这次找到的是一个值得使用的曝光起点：**光线充足且高光可控时，SDR64 可以兼顾亮部保留和暗部改善。**
 
-## 附录：数据、方法与可复核资料
-
-本次测试没有条件测定传感器绝对动态范围。相机内部的模拟增益、读出架构和模式实现，仍属于需要进一步验证的问题。
-
-前两轮 Premiere 导出片的噪声采用连续 50 帧的时间标准差，去除固定的逐像素平均及逐帧公共亮度波动。第二轮 49 个点中，相邻帧差分法与时间标准差法的结果基本一致；七个代表点另取不重叠的 50 帧复核，同一门板噪声幅度变化最大约为 1.24%。
-
-One more thing 的直接 RAW 补充使用独立的方法：旧素材暗部测量为连续 16 帧；新一轮每条使用八帧黑场及每个光圈三个间隔亮场样本，后者用于响应与稳定性比较。两轮的场景和偏置校正不同，不能直接横比绝对 RAW 数值。具体方法与保留的测量值见下列补充附件。
-
-
-<div class="article-table-scroll article-table-compact" tabindex="0" role="region" aria-label="公开数据与方法附件">
-
-| 内容 | 文件 |
-|---|---|
-| 脱敏说明与样本代号 | {% url_for "公开样本表" /downloads/z9-nraw-sdr-nlog/data/public_sample_catalog.json %} |
-| 第一轮拍摄条件、解码方法、高光与噪声结果 | {% url_for "脱敏报告" /downloads/z9-nraw-sdr-nlog/data/FINAL_CMoff_comparison_zh.txt %} · {% url_for "测量数据" /downloads/z9-nraw-sdr-nlog/data/comparison_results.json %} |
-| 色彩管理及导出核验 | {% url_for "导出核验结果" /downloads/z9-nraw-sdr-nlog/data/CMoff_validation_summary.json %} |
-| 同亮度噪声热力图 | {% url_for "方法与统计摘要" /downloads/z9-nraw-sdr-nlog/data/noise_ratio_heatmap.json %} · {% url_for "区域数值与掩膜" /downloads/z9-nraw-sdr-nlog/data/noise_ratio_heatmap.npz %} |
-| 两组纸面原生裁切来源 | {% url_for "样本代号、帧号、裁切位置与显示设置" /downloads/z9-nraw-sdr-nlog/data/trio_native_crop_sources.json %} |
-| 时间噪声定义与交叉检查 | {% url_for "第一轮时间噪声数据" /downloads/z9-nraw-sdr-nlog/data/temporal_metrics.json %} |
-| 第二轮完整 49 点结果 | {% url_for "49 点数据" /downloads/z9-nraw-sdr-nlog/data/ROUND2_expanded_results.json %} · {% url_for "数字矩阵" /downloads/z9-nraw-sdr-nlog/images/ROUND2_49_noise_highlight_matrix.png %} |
-| 第二轮实拍与原生像素 | {% url_for "49 点纸面对照" /downloads/z9-nraw-sdr-nlog/images/ROUND2_all49_paper_contact.jpg %} · {% url_for "七组代表样本" /downloads/z9-nraw-sdr-nlog/images/ROUND2_seven_representative_samples.jpg %} |
-| LUT 文件名称、来源与校验信息 | {% url_for "LUT 清单" /downloads/z9-nraw-sdr-nlog/data/lut_inventory.json %} |
-| V01、V02 与新版 RED 的严格剪切检查 | {% url_for "完整数值结果" /downloads/z9-nraw-sdr-nlog/data/RED_technical_clipping_comparison.json %} |
-| RWG／Log3G10 配合 RED IPP2 的补充检查 | {% url_for "中性响应数据" /downloads/z9-nraw-sdr-nlog/data/blog_direct_IPP2_neutral_check.json %} |
-| One more thing 低 ISO 响应与高光复核 | {% url_for "完整统计与比值" /downloads/z9-nraw-sdr-nlog/data/low_iso_raw_response.json %} |
-| 低 ISO 补拍条件、取样及方法 | {% url_for "方法与公开样本" /downloads/z9-nraw-sdr-nlog/data/low_iso_capture_method.json %} |
-| SDR64 增加曝光后的暗部补充 | {% url_for "16 帧测量及同进光对照" /downloads/z9-nraw-sdr-nlog/data/low_iso_shadow_followup.json %} |
-
-</div>
-
-编码与工作流程依据可参考 [RED 的 RWG／Log3G10 白皮书](https://docs.red.com/955-0187/PDF/915-0187%20Rev-C%20%20%20RED%20OPS,%20White%20Paper%20on%20REDWideGamutRGB%20and%20Log3G10.pdf)、[尼康 N-Log 规范](https://download.nikonimglib.com/archive3/deHU500g8zYS03Crat379bMLUc33/N-Log_Specification_%28En%2901.pdf)，以及[尼康的 Premiere Pro RAW 编辑指南](https://onlinemanual.nikonimglib.com/technicalguide/log_raw/video_recording_editing/en/edit_with_premiere_pro_14.html)。
