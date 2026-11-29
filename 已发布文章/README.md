@@ -7,7 +7,7 @@
 | 2026-11-29 | [FL3 (Fade 0 / Sharpness 2 / SharpnessRange 2 / Clarity 0) + AWB 白色优先 (B1, M1)](sony-fl3-softskin-20261129/article.md) | 2 | 0 | 0 |
 | 2026-11-22 | [索尼 α7R VI 低 ISO 暗部实测｜快门、ISO 640 和三种 RAW](sony-a7r-vi-raw-shadows-test-20261122/article.md) | 2 | 0 | 0 |
 | 2026-11-03 | [Sony CEA-G240T + MRW-G3 实测：读 1600 +，写入 “Up to” 1500 +](sony-cea-g240t-mrw-g3-review-20261103/article.md) | 1 | 0 | 0 |
-| 2026-10-29 | [一张 45MP NEF 降噪要多久？PureRAW 实测：RTX 5090 vs M5 Pro](pureraw-z9-fx-dx-speedtest-20261029/article.md) | 0 | 0 | 0 |
+| 2026-10-29 | [PureRAW XD3 批量降噪实测｜RTX 5090 和 M5 Pro 处理 Z9、α7R VI 原片](pureraw-z9-fx-dx-speedtest-20261029/article.md) | 0 | 0 | 0 |
 | 2026-10-25 | [AI 降噪缩小了多少画幅差距？从 Z9、Zf 的裁切实验看噪声、信噪比与细节](z9-zf-noise-snr/article.md) | 5 | 0 | 0 |
 | 2026-10-23 | [Z9 N-RAW 的 SDR 与 N-Log：高光、暗部噪声与曝光选择实测](z9-nraw-sdr-nlog/article.md) | 9 | 0 | 3 |
 | 2026-10-09 | [2026 年 10 月 1–7 日观鸟小结](birdwatching-october-2026/article.md) | 10 | 10 | 0 |
