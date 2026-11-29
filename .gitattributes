@@ -10,3 +10,9 @@
 # Keep original downloads byte-for-byte, including their line endings.
 source/downloads/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
 source/downloads/**/*.svg -diff
+
+# Preserve the same bytes for editable article assets and original downloads.
+已发布文章/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+已发布文章/**/article.md text eol=lf
+已发布文章/**/photo_comparisons.json text eol=lf
+已发布文章/README.md text eol=lf

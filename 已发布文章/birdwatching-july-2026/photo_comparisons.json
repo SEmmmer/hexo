@@ -1,0 +1,66 @@
+{
+  "version": "v3",
+  "markdown": "blog-v2.md",
+  "html": "blog-v5.html",
+  "month": "2026-07",
+  "label": "7 月",
+  "route": "2026/08/01/birdwatching-july-2026/",
+  "photos": [
+    {
+      "id": "B01",
+      "image": "previews/B01_EMB_3974.jpg",
+      "comparison": "previews/raw/B01_EMB_3974_embedded.jpg",
+      "status": "nef_embedded_jpeg",
+      "sha256": "4336d0201c3bdeaff2992abc7806c0ca1bb447c09a596e9be5e56aeed840c794",
+      "alt": "B01 原片：相机记录的完整画面，NEF 内嵌 JPEG，未额外裁切或调色。",
+      "label": "原片 · NEF 内嵌 JPEG · 8256 × 5504",
+      "button": "查看原片",
+      "state": "成片"
+    },
+    {
+      "id": "B02",
+      "image": "previews/B02_EMD_8213.jpg",
+      "comparison": "previews/raw/B02_EMD_8213_embedded.jpg",
+      "status": "nef_embedded_jpeg",
+      "sha256": "0195122513abb072e4ea1fbabb6732766297ac0dbf5ff04b165ae51d3e222b79",
+      "alt": "B02 原片：相机记录的完整画面，NEF 内嵌 JPEG，未额外裁切或调色。",
+      "label": "原片 · NEF 内嵌 JPEG · 8256 × 5504",
+      "button": "查看原片",
+      "state": "成片"
+    },
+    {
+      "id": "B03",
+      "image": "previews/B03_EMB_5589.jpg",
+      "comparison": "previews/raw/B03_EMB_5589_embedded.jpg",
+      "status": "nef_embedded_jpeg",
+      "sha256": "ad3c818909c6befc241cc0f147c9a01f4747d1429b3a84a29ba283e7efba1e35",
+      "alt": "B03 原片：相机记录的完整画面，NEF 内嵌 JPEG，未额外裁切或调色。",
+      "label": "原片 · NEF 内嵌 JPEG · 8256 × 5504",
+      "button": "查看原片",
+      "state": "成片"
+    },
+    {
+      "id": "B04",
+      "image": "previews/B04_EMB_9956.jpg",
+      "comparison": "previews/raw/B04_EMB_9956_embedded.jpg",
+      "status": "nef_embedded_jpeg",
+      "sha256": "e108d05e82ca4be65a3bb87eab1ca547c3b52ed5c5c28df9d81a8368039ac159",
+      "alt": "B04 原片：相机记录的完整画面，NEF 内嵌 JPEG，未额外裁切或调色。",
+      "label": "原片 · NEF 内嵌 JPEG · 8256 × 5504",
+      "button": "查看原片",
+      "state": "成片"
+    },
+    {
+      "id": "B05",
+      "image": "previews/B05_EMB_0440.jpg",
+      "comparison": null,
+      "status": "raw_not_found",
+      "sha256": null,
+      "alt": null,
+      "label": null,
+      "button": "原片暂缺",
+      "state": "尚未找到对应 NEF"
+    }
+  ],
+  "note": "原片预览直接提取自 NEF 中的相机 JPEG，保留拍摄时的画幅与机内色彩；未再裁切或调色。它用于对照原始构图与相机呈色，并非线性 RAW 解码。 网页展示图经过等比例缩小和压缩，点击图片可查看完整 JPEG。"
+}
